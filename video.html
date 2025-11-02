@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Tutorial - FarmaVital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .video-container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            margin: 40px auto;
+            box-shadow: var(--shadow);
+            text-align: center;
+            max-width: 900px;
+        }
+        
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            margin: 30px auto;
+            background: #000;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .video-placeholder {
+            width: 100%;
+            height: 500px;
+            background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .video-icon {
+            font-size: 4rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .video-text {
+            text-align: center;
+        }
+        
+        .video-text h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .video-placeholder {
+                height: 300px;
+            }
+            
+            .video-icon {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-pills"></i>
+                <h1>Farma<span>Vital</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="analisis_estructurado.html">ANÁLISIS ESTRUCTURADO</a></li>
+                    <li><a href="orientado_objetos.html">ORIENTADO A OBJETOS</a></li>
+                    <li><a href="marco_teorico.html">MARCO TEÓRICO</a></li>
+                    <li><a href="video.html" class="active">VIDEO</a></li>
+                    <li><a href="contactos.html">CONTACTOS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Video Tutorial del Proyecto</h2>
+            <p>Exploración visual completa del sistema de gestión para FarmaVital</p>
+        </div>
+    </section>
+
+    <!-- Sección del Video -->
+    <section class="diagrams-section">
+        <div class="container">
+            <div class="video-container">
+                <div class="section-title">
+                    <h2>Presentación del Sistema FarmaVital</h2>
+                </div>
+                
+                <div class="video-wrapper">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle video-icon"></i>
+                        <div class="video-text">
+                            <h3>Espacio para Video de Explicación</h3>
+                            <p>Insertar video tutorial del proyecto aquí</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>FarmaVital</h3>
+                    <p>Tu farmacia de confianza, comprometida con tu salud y bienestar.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="analisis_estructurado.html">Análisis Estructurado</a>
+                    <a href="orientado_objetos.html">Orientado a Objetos</a>
+                    <a href="marco_teorico.html">Marco Teórico</a>
+                    <a href="video.html">Video Tutorial</a>
+                    <a href="contactos.html">Contactos</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@farmavital.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 FarmaVital. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis Estructurado - FarmaVital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .model-section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow);
+        }
+        
+        .model-title {
+            color: var(--primary);
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+        }
+        
+        .subsection {
+            margin: 25px 0;
+            padding: 20px;
+            background: var(--light);
+            border-radius: 8px;
+            border-left: 4px solid var(--secondary);
+        }
+        
+        .subsection h3 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .diagram-space {
+            background: #f8f9fa;
+            border: 2px dashed #dee2e6;
+            border-radius: 8px;
+            padding: 40px;
+            margin: 20px 0;
+            text-align: center;
+            color: var(--gray);
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .diagram-space i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: var(--gray);
+        }
+        
+        .diagram-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .diagram-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid var(--light);
+            text-align: center;
+        }
+        
+        .diagram-card h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .mini-diagram {
+            background: #e9ecef;
+            height: 200px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-pills"></i>
+                <h1>Farma<span>Vital</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="analisis_estructurado.html" class="active">ANÁLISIS ESTRUCTURADO</a></li>
+                    <li><a href="orientado_objetos.html">ORIENTADO A OBJETOS</a></li>
+                    <li><a href="marco_teorico.html">MARCO TEÓRICO</a></li>
+                    <li><a href="video.html">VIDEO</a></li>
+                    <li><a href="contactos.html">CONTACTOS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Análisis Estructurado</h2>
+            <p>Modelado del sistema mediante el paradigma de análisis estructurado</p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <section class="diagrams-section">
+        <div class="container">
+            
+            <!-- MODELO AMBIENTAL -->
+            <div class="model-section">
+                <h2 class="model-title">Modelo Ambiental</h2>
+                
+                <!-- Declaración de Propósitos -->
+                <div class="subsection">
+                    <h3><i class="fas fa-bullseye"></i> Declaración de Propósitos</h3>
+                    <p>El sistema de gestión para FarmaVital tiene como propósito principal automatizar y optimizar los procesos operativos de la farmacia, incluyendo el control de inventario, gestión de ventas, administración de proveedores y generación de reportes, con el fin de mejorar la eficiencia operativa y la calidad del servicio al cliente.</p>
+                    
+                    <div class="diagram-space">
+                        <i class="fas fa-file-alt"></i>
+                        <h4>Documento de Declaración de Propósitos</h4>
+                        <p>Espacio para insertar el documento formal de declaración de propósitos</p>
+                    </div>
+                </div>
+                
+                <!-- Diagrama de Contexto -->
+                <div class="subsection">
+                    <h3><i class="fas fa-project-diagram"></i> Diagrama de Contexto</h3>
+                    <p>Representa el sistema como un único proceso mostrando las entidades externas con las que interactúa y los flujos de datos entre ellas.</p>
+                    
+                    <div class="diagram-space">
+                        <i class="fas fa-sitemap"></i>
+                        <h4>Diagrama de Contexto del Sistema</h4>
+                        <p>Espacio para insertar la imagen del diagrama de contexto</p>
+                    </div>
+                </div>
+                
+                <!-- Lista de Acontecimientos -->
+                <div class="subsection">
+                    <h3><i class="fas fa-list-ol"></i> Lista de Acontecimientos</h3>
+                    <p>Eventos externos que activan procesos dentro del sistema:</p>
+                    
+                    <div style="background: white; padding: 20px; border-radius: 8px; margin: 15px 0;">
+                        <h4 style="color: var(--primary); margin-bottom: 15px;">Acontecimientos Identificados:</h4>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;">
+                            <div style="background: #e8f5e8; padding: 15px; border-radius: 6px;">
+                                <h5 style="color: var(--secondary);">Eventos del Cliente</h5>
+                                <ul>
+                                    <li>Solicitud de producto</li>
+                                    <li>Realización de compra</li>
+                                    <li>Consulta de precios</li>
+                                    <li>Presentación de receta</li>
+                                </ul>
+                            </div>
+                            <div style="background: #e3f2fd; padding: 15px; border-radius: 6px;">
+                                <h5 style="color: var(--primary);">Eventos del Sistema</h5>
+                                <ul>
+                                    <li>Stock bajo de producto</li>
+                                    <li>Medicamento próximo a caducar</li>
+                                    <li>Pedido automático a proveedor</li>
+                                    <li>Generación de reporte</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODELO DE COMPORTAMIENTO -->
+            <div class="model-section">
+                <h2 class="model-title">Modelo de Comportamiento</h2>
+                
+                <!-- Diagrama de Flujo de Datos por Niveles -->
+                <div class="subsection">
+                    <h3><i class="fas fa-code-branch"></i> Diagrama de Flujo de Datos por Niveles (DFD)</h3>
+                    <p>Representación jerárquica de los procesos del sistema y el flujo de información entre ellos.</p>
+                    
+                    <div class="diagram-grid">
+                        <div class="diagram-card">
+                            <h4>DFD Nivel 0 - Contexto</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-circle"></i>
+                            </div>
+                            <p>Vista general del sistema y entidades externas</p>
+                        </div>
+                        <div class="diagram-card">
+                            <h4>DFD Nivel 1 - Procesos Principales</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <p>Descomposición en procesos principales</p>
+                        </div>
+                        <div class="diagram-card">
+                            <h4>DFD Nivel 2 - Detalle de Procesos</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-sitemap"></i>
+                            </div>
+                            <p>Detalle de subprocesos y flujos específicos</p>
+                        </div>
+                    </div>
+                    
+                    <div class="diagram-space" style="margin-top: 20px;">
+                        <i class="fas fa-diagram-project"></i>
+                        <h4>Diagramas DFD Completos</h4>
+                        <p>Espacio para insertar las imágenes de todos los niveles DFD</p>
+                    </div>
+                </div>
+                
+                <!-- Diagrama Entidad Relación -->
+                <div class="subsection">
+                    <h3><i class="fas fa-database"></i> Diagrama Entidad Relación</h3>
+                    <p>Modelo conceptual de datos que representa las entidades, sus atributos y las relaciones entre ellas.</p>
+                    
+                    <div class="diagram-space">
+                        <i class="fas fa-cubes"></i>
+                        <h4>Modelo Entidad-Relación</h4>
+                        <p>Espacio para insertar la imagen del diagrama ER</p>
+                    </div>
+                    
+                    <div style="background: white; padding: 20px; border-radius: 8px; margin-top: 15px;">
+                        <h4 style="color: var(--primary);">Entidades Principales:</h4>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                            <div>
+                                <strong>Producto</strong>
+                                <ul>
+                                    <li>Código</li>
+                                    <li>Nombre</li>
+                                    <li>Precio</li>
+                                    <li>Stock</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Cliente</strong>
+                                <ul>
+                                    <li>ID</li>
+                                    <li>Nombre</li>
+                                    <li>Teléfono</li>
+                                    <li>Email</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Venta</strong>
+                                <ul>
+                                    <li>Número</li>
+                                    <li>Fecha</li>
+                                    <li>Total</li>
+                                    <li>Cliente</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Diagrama de Transición de Estados -->
+                <div class="subsection">
+                    <h3><i class="fas fa-exchange-alt"></i> Diagrama de Transición de Estados</h3>
+                    <p>Representa los diferentes estados por los que pasa un objeto y las transiciones entre ellos en respuesta a eventos.</p>
+                    
+                    <div class="diagram-space">
+                        <i class="fas fa-random"></i>
+                        <h4>Diagrama de Transición de Estados</h4>
+                        <p>Espacio para insertar la imagen del diagrama de estados</p>
+                    </div>
+                    
+                    <div style="background: #fff3e0; padding: 20px; border-radius: 8px; margin-top: 15px;">
+                        <h4 style="color: #ff6b00;">Estados Modelados:</h4>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                            <div>
+                                <strong>Estado de Producto</strong>
+                                <ul>
+                                    <li>Disponible</li>
+                                    <li>Agotado</li>
+                                    <li>Caducado</li>
+                                    <li>Descontinuado</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Estado de Venta</strong>
+                                <ul>
+                                    <li>Pendiente</li>
+                                    <li>Completada</li>
+                                    <li>Cancelada</li>
+                                    <li>Facturada</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Documentación -->
+                <div class="subsection">
+                    <h3><i class="fas fa-file-alt"></i> Documentación</h3>
+                    <p>Especificaciones detalladas de procesos, datos y reglas de negocio.</p>
+                    
+                    <div class="diagram-grid">
+                        <div class="diagram-card">
+                            <h4>Diccionario de Datos</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <p>Definición de todos los elementos de datos</p>
+                        </div>
+                        <div class="diagram-card">
+                            <h4>Especificación de Procesos</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <p>Descripción detallada de cada proceso</p>
+                        </div>
+                        <div class="diagram-card">
+                            <h4>Reglas de Negocio</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-gavel"></i>
+                            </div>
+                            <p>Normas y restricciones del sistema</p>
+                        </div>
+                    </div>
+                    
+                    <div class="diagram-space" style="margin-top: 20px;">
+                        <i class="fas fa-folder-open"></i>
+                        <h4>Documentación Completa</h4>
+                        <p>Espacio para insertar documentos de especificación</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>FarmaVital</h3>
+                    <p>Tu farmacia de confianza, comprometida con tu salud y bienestar. Ofrecemos productos farmacéuticos de calidad y servicios de salud integrales.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="analisis_estructurado.html">Análisis Estructurado</a>
+                    <a href="orientado_objetos.html">Orientado a Objetos</a>
+                    <a href="marco_teorico.html">Marco Teórico</a>
+                    <a href="video.html">Video Tutorial</a>
+                    <a href="contactos.html">Contactos</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@farmavital.com</p>
+                    <p><i class="fas fa-clock"></i> Lunes a Sábado: 8:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 FarmaVital. Todos los derechos reservados. | Proyecto de Análisis y Diseño de Sistemas</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Efecto de aparición al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Aplicar efecto a las secciones
+        document.querySelectorAll('.model-section, .subsection').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

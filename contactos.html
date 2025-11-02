@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos - FarmaVital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contactos-container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            margin: 40px auto;
+            box-shadow: var(--shadow);
+            max-width: 900px;
+        }
+        
+        .contactos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .contacto-card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: var(--transition);
+            border-top: 4px solid var(--primary);
+        }
+        
+        .contacto-card:hover {
+            transform: translateY(-5px);
+            background: white;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .contacto-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .whatsapp { color: #25D366; }
+        .facebook { color: #1877F2; }
+        .gmail { color: #EA4335; }
+        
+        .contacto-info h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .contacto-link {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            margin-top: 10px;
+        }
+        
+        .contacto-link:hover {
+            background: var(--secondary);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-pills"></i>
+                <h1>Farma<span>Vital</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="analisis_estructurado.html">ANÁLISIS ESTRUCTURADO</a></li>
+                    <li><a href="orientado_objetos.html">ORIENTADO A OBJETOS</a></li>
+                    <li><a href="marco_teorico.html">MARCO TEÓRICO</a></li>
+                    <li><a href="video.html">VIDEO</a></li>
+                    <li><a href="contactos.html" class="active">CONTACTOS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Contactos</h2>
+            <p>Estamos disponibles para atenderte a través de nuestros canales de comunicación</p>
+        </div>
+    </section>
+
+    <!-- Sección de Contactos -->
+    <section class="diagrams-section">
+        <div class="container">
+            <div class="contactos-container">
+                <div class="section-title">
+                    <h2>Canales de Contacto</h2>
+                </div>
+                
+                <div class="contactos-grid">
+                    <!-- WhatsApp -->
+                    <div class="contacto-card">
+                        <div class="contacto-icon">
+                            <i class="fab fa-whatsapp whatsapp"></i>
+                        </div>
+                        <div class="contacto-info">
+                            <h3>WhatsApp</h3>
+                            <p>Comunícate con nosotros por WhatsApp para consultas rápidas</p>
+                            <a href="https://wa.me/1234567890" class="contacto-link">
+                                <i class="fab fa-whatsapp"></i> Escribir por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Facebook -->
+                    <div class="contacto-card">
+                        <div class="contacto-icon">
+                            <i class="fab fa-facebook facebook"></i>
+                        </div>
+                        <div class="contacto-info">
+                            <h3>Facebook</h3>
+                            <p>Síguenos en Facebook para estar al día con nuestras promociones</p>
+                            <a href="https://facebook.com/farmavital" class="contacto-link">
+                                <i class="fab fa-facebook"></i> Seguir en Facebook
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Gmail -->
+                    <div class="contacto-card">
+                        <div class="contacto-icon">
+                            <i class="fas fa-envelope gmail"></i>
+                        </div>
+                        <div class="contacto-info">
+                            <h3>Gmail</h3>
+                            <p>Envíanos un correo electrónico para consultas detalladas</p>
+                            <a href="mailto:farmavital@gmail.com" class="contacto-link">
+                                <i class="fas fa-envelope"></i> Enviar Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>FarmaVital</h3>
+                    <p>Tu farmacia de confianza, comprometida con tu salud y bienestar.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="analisis_estructurado.html">Análisis Estructurado</a>
+                    <a href="orientado_objetos.html">Orientado a Objetos</a>
+                    <a href="marco_teorico.html">Marco Teórico</a>
+                    <a href="video.html">Video Tutorial</a>
+                    <a href="contactos.html">Contactos</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@farmavital.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 FarmaVital. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

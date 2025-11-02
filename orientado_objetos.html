@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orientado a Objetos - FarmaVital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .phase-section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow);
+        }
+        
+        .phase-title {
+            color: var(--primary);
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+        }
+        
+        .subsection {
+            margin: 25px 0;
+            padding: 20px;
+            background: var(--light);
+            border-radius: 8px;
+            border-left: 4px solid var(--secondary);
+        }
+        
+        .subsection h3 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .concept-space {
+            background: #f8f9fa;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 15px 0;
+            min-height: 120px;
+        }
+        
+        .diagram-space {
+            background: #f8f9fa;
+            border: 2px dashed #dee2e6;
+            border-radius: 8px;
+            padding: 40px;
+            margin: 20px 0;
+            text-align: center;
+            color: var(--gray);
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .diagram-space i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: var(--gray);
+        }
+        
+        .diagram-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .diagram-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid var(--light);
+            text-align: center;
+        }
+        
+        .diagram-card h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .mini-diagram {
+            background: #e9ecef;
+            height: 200px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+        
+        .code-example {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        
+        .principle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .principle-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid var(--primary);
+            text-align: center;
+        }
+        
+        .principle-card i {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-pills"></i>
+                <h1>Farma<span>Vital</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="analisis_estructurado.html">ANÁLISIS ESTRUCTURADO</a></li>
+                    <li><a href="orientado_objetos.html" class="active">ORIENTADO A OBJETOS</a></li>
+                    <li><a href="marco_teorico.html">MARCO TEÓRICO</a></li>
+                    <li><a href="video.html">VIDEO</a></li>
+                    <li><a href="contactos.html">CONTACTOS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Análisis y Diseño Orientado a Objetos</h2>
+            <p>Modelado del sistema mediante el paradigma de orientación a objetos</p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <section class="diagrams-section">
+        <div class="container">
+            
+            <!-- AOO: ANÁLISIS ORIENTADO A OBJETOS -->
+            <div class="phase-section">
+                <h2 class="phase-title">AOO: Análisis Orientado a Objetos</h2>
+                
+                <!-- Conceptos Fundamentales -->
+                <div class="subsection">
+                    <h3><i class="fas fa-cube"></i> Conceptos Fundamentales</h3>
+                    <div class="concept-space">
+                        <p><strong>CONCEPTO:</strong> El Análisis Orientado a Objetos se enfoca en identificar y modelar los objetos del dominio del problema, sus características y las relaciones entre ellos, sin considerar aspectos de implementación.</p>
+                    </div>
+                </div>
+                
+                <!-- Diagrama de Casos de Uso -->
+                <div class="subsection">
+                    <h3><i class="fas fa-user-circle"></i> Diagrama de Casos de Uso</h3>
+                    <p>Representa las funcionalidades del sistema desde la perspectiva de los usuarios y las interacciones entre actores y el sistema.</p>
+                    
+                    <div class="diagram-space">
+                        <i class="fas fa-project-diagram"></i>
+                        <h4>Diagrama de Casos de Uso</h4>
+                        <p>Espacio para insertar la imagen del diagrama de casos de uso</p>
+                    </div>
+                </div>
+                
+                <!-- Modelo de Dominio -->
+                <div class="subsection">
+                    <h3><i class="fas fa-sitemap"></i> Modelo de Dominio</h3>
+                    <p>Representación conceptual de las entidades principales del negocio y sus relaciones.</p>
+                    
+                    <div class="diagram-space">
+                        <i class="fas fa-cubes"></i>
+                        <h4>Modelo de Dominio Conceptual</h4>
+                        <p>Espacio para insertar la imagen del modelo de dominio</p>
+                    </div>
+                </div>
+                
+                <!-- Glosario de Términos -->
+                <div class="subsection">
+                    <h3><i class="fas fa-book"></i> Glosario de Términos</h3>
+                    <div class="concept-space">
+                        <p><strong>CONCEPTO:</strong> Diccionario que define todos los términos importantes del dominio, incluyendo clases, atributos, operaciones y relaciones identificadas durante el análisis.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DOO: DISEÑO ORIENTADO A OBJETOS -->
+            <div class="phase-section">
+                <h2 class="phase-title">DOO: Diseño Orientado a Objetos</h2>
+                
+                <!-- Diagrama de Clases -->
+                <div class="subsection">
+                    <h3><i class="fas fa-project-diagram"></i> Diagrama de Clases</h3>
+                    <p>Representa la estructura estática del sistema mostrando clases, sus atributos, métodos y relaciones entre ellas.</p>
+                    
+                    <div class="diagram-space" style="min-height: 500px;">
+                        <i class="fas fa-diagram-project"></i>
+                        <h4>Diagrama de Clases del Sistema</h4>
+                        <p>Espacio para insertar la imagen del diagrama de clases completo</p>
+                    </div>
+                    
+                    <div style="background: white; padding: 20px; border-radius: 8px; margin-top: 15px;">
+                        <h4 style="color: var(--primary);">Clases Principales Identificadas:</h4>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                            <div style="background: #e8f5e8; padding: 15px; border-radius: 6px;">
+                                <strong>Producto</strong>
+                                <ul>
+                                    <li>-codigo: String</li>
+                                    <li>-nombre: String</li>
+                                    <li>-precio: Double</li>
+                                    <li>+calcularPrecio()</li>
+                                </ul>
+                            </div>
+                            <div style="background: #e3f2fd; padding: 15px; border-radius: 6px;">
+                                <strong>Cliente</strong>
+                                <ul>
+                                    <li>-id: String</li>
+                                    <li>-nombre: String</li>
+                                    <li>-telefono: String</li>
+                                    <li>+realizarCompra()</li>
+                                </ul>
+                            </div>
+                            <div style="background: #fff3e0; padding: 15px; border-radius: 6px;">
+                                <strong>Venta</strong>
+                                <ul>
+                                    <li>-numero: String</li>
+                                    <li>-fecha: Date</li>
+                                    <li>-total: Double</li>
+                                    <li>+calcularTotal()</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Diagramas de Comportamiento -->
+                <div class="subsection">
+                    <h3><i class="fas fa-exchange-alt"></i> Diagramas de Comportamiento</h3>
+                    
+                    <div class="diagram-grid">
+                        <div class="diagram-card">
+                            <h4>Diagrama de Secuencia</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-sort-amount-down"></i>
+                            </div>
+                            <p>Interacción entre objetos en el tiempo</p>
+                        </div>
+                        <div class="diagram-card">
+                            <h4>Diagrama de Actividades</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <p>Flujo de actividades y procesos</p>
+                        </div>
+                        <div class="diagram-card">
+                            <h4>Diagrama de Estados</h4>
+                            <div class="mini-diagram">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <p>Estados y transiciones de objetos</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Patrones de Diseño -->
+                <div class="subsection">
+                    <h3><i class="fas fa-puzzle-piece"></i> Patrones de Diseño</h3>
+                    <div class="concept-space">
+                        <p><strong>CONCEPTO:</strong> Soluciones reutilizables para problemas comunes de diseño. En el sistema FarmaVital se aplican patrones como Singleton para la conexión a base de datos, Factory para la creación de objetos y Observer para notificaciones.</p>
+                    </div>
+                </div>
+                
+                <!-- Arquitectura del Sistema -->
+                <div class="subsection">
+                    <h3><i class="fas fa-layer-group"></i> Arquitectura del Sistema</h3>
+                    <div class="concept-space">
+                        <p><strong>CONCEPTO:</strong> La arquitectura sigue el patrón MVC (Modelo-Vista-Controlador) separando la lógica de negocio, la interfaz de usuario y el control de flujo de la aplicación.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- POO: PROGRAMACIÓN ORIENTADA A OBJETOS -->
+            <div class="phase-section">
+                <h2 class="phase-title">POO: Programación Orientada a Objetos</h2>
+                
+                <!-- Principios de POO -->
+                <div class="subsection">
+                    <h3><i class="fas fa-star"></i> Principios de POO</h3>
+                    
+                    <div class="principle-grid">
+                        <div class="principle-card">
+                            <i class="fas fa-box"></i>
+                            <h4>Encapsulamiento</h4>
+                            <p>Ocultamiento de los detalles internos de una clase</p>
+                        </div>
+                        <div class="principle-card">
+                            <i class="fas fa-sitemap"></i>
+                            <h4>Herencia</h4>
+                            <p>Mecanismo de reutilización y especialización</p>
+                        </div>
+                        <div class="principle-card">
+                            <i class="fas fa-shapes"></i>
+                            <h4>Polimorfismo</h4>
+                            <p>Capacidad de objetos de responder de diferentes formas</p>
+                        </div>
+                        <div class="principle-card">
+                            <i class="fas fa-eye"></i>
+                            <h4>Abstracción</h4>
+                            <p>Simplificación de la realidad capturando lo esencial</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Ejemplos de Código -->
+                <div class="subsection">
+                    <h3><i class="fas fa-code"></i> Ejemplos de Implementación</h3>
+                    
+                    <div class="code-example">
+                        <span style="color: #569cd6;">public class</span> <span style="color: #4ec9b0;">Producto</span> {<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">private</span> <span style="color: #569cd6;">String</span> codigo;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">private</span> <span style="color: #569cd6;">String</span> nombre;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">private</span> <span style="color: #569cd6;">double</span> precio;<br>
+                        <br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">public</span> <span style="color: #4ec9b0;">Producto</span>(<span style="color: #569cd6;">String</span> codigo, <span style="color: #569cd6;">String</span> nombre, <span style="color: #569cd6;">double</span> precio) {<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">this</span>.codigo = codigo;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">this</span>.nombre = nombre;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">this</span>.precio = precio;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                        <br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">public</span> <span style="color: #569cd6;">double</span> <span style="color: #dcdcaa;">calcularPrecioConIVA</span>() {<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #569cd6;">return</span> precio * 1.18;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                        }
+                    </div>
+                </div>
+                
+                <!-- Tecnologías de Implementación -->
+                <div class="subsection">
+                    <h3><i class="fas fa-cogs"></i> Tecnologías de Implementación</h3>
+                    <div class="concept-space">
+                        <p><strong>CONCEPTO:</strong> El sistema se implementa utilizando tecnologías web modernas: HTML5, CSS3 y JavaScript para el frontend, con posibilidad de extenderse a frameworks como React o Angular. Para el backend se puede utilizar Java Spring Boot o Node.js con bases de datos relacionales como MySQL.</p>
+                    </div>
+                </div>
+                
+                <!-- Pruebas Unitarias -->
+                <div class="subsection">
+                    <h3><i class="fas fa-vial"></i> Pruebas Unitarias</h3>
+                    <div class="concept-space">
+                        <p><strong>CONCEPTO:</strong> Las pruebas unitarias verifican el correcto funcionamiento de cada clase y método de forma aislada, garantizando la calidad del código y facilitando el mantenimiento del sistema.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>FarmaVital</h3>
+                    <p>Tu farmacia de confianza, comprometida con tu salud y bienestar. Ofrecemos productos farmacéuticos de calidad y servicios de salud integrales.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="analisis_estructurado.html">Análisis Estructurado</a>
+                    <a href="orientado_objetos.html">Orientado a Objetos</a>
+                    <a href="marco_teorico.html">Marco Teórico</a>
+                    <a href="video.html">Video Tutorial</a>
+                    <a href="contactos.html">Contactos</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@farmavital.com</p>
+                    <p><i class="fas fa-clock"></i> Lunes a Sábado: 8:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 FarmaVital. Todos los derechos reservados. | Proyecto de Análisis y Diseño de Sistemas</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Efecto de aparición al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Aplicar efecto a las secciones
+        document.querySelectorAll('.phase-section, .subsection').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
